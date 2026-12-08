@@ -14,7 +14,7 @@ For schools, colleges, offices, hospitals and events. Works offline on Windows a
 ![macOS](https://img.shields.io/badge/macOS-Apple%20silicon%20%7C%20Intel-111111)
 ![Free trial](https://img.shields.io/badge/free%20trial-15%20days-16a34a)
 
-[Website](https://idcraft-studio-9q9.pages.dev) · [Download](#-download) · [Features](#-features) · [What's new](#-whats-new-in-144) · [Install help](#-install) · [Licence](#-licence-and-prices) · [FAQ](#-questions)
+[Website](https://idcraft-studio-9q9.pages.dev) · [Download](#-download) · [Features](#-features) · [What's new](#-whats-new-in-145) · [Install help](#-install) · [Licence](#-licence-and-prices) · [FAQ](#-questions)
 
 </div>
 
@@ -49,8 +49,17 @@ These links always give the newest version. Every feature is free to try for **1
 
 ---
 
-## 🆕 What's new in 1.4.4
+## 🆕 What's new in 1.4.5
 
+- **Photo edits for everyone at once** — set up one photo the way you like (shape, background, colour, face size, skin smoothing) and press **Use for all other photos**. **✨ AI photos** now shows a before/after preview, and has **Stop** and **Undo**.
+- **Many more old Indian fonts** — names typed in Kruti Dev, Devlys, Shree-Lipi (0714, 0702, 0715, Dev Ratna, San-0962), Akruti, Chanakya, Walkman Chanakya, Shivaji, APS-DV, DV-TTSurekh, 4CGandhi, Shusha and AnmolLipi are turned into proper Unicode when you import an Excel or Word file.
+- **Dates and numbers stay as typed** — phone numbers, dates and e-mail addresses in those fonts are never changed.
+- **A check when it matters** — if a font's conversion is new, the import asks you to look over the names and shows any that still have unknown signs.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.4.4**
 - **Craftu, your helper** — press **Ctrl + Space** or **F1**, or type *"hey craftu"*. Ask in any of the 12 languages or in Hinglish. Craftu can import an Excel file, change the card size, add a QR code, set the background and more — asking for your OK at every step, with **Undo** for every change.
 - **Buy inside the app** — pick a plan in **⚙ › Licence…** and pay with UPI, card, net banking or wallet. The app activates itself once the payment is confirmed.
 - **Reinstall without paying again** — reinstalling on the same computer, even years later, brings your licence back by itself.
@@ -58,9 +67,6 @@ These links always give the newest version. Every feature is free to try for **1
 - **678 emoji** in 13 groups, including school, work, health, festivals and ID-card details.
 - **Better text** — a red dashed box shows text that doesn't fit; new *Justify* alignment; shrink-to-fit works for several lines.
 - **Many fixes** — long numbers such as Aadhaar no longer turn into `1.23457E+11`, dates are no longer a day early, barcodes and QR codes scan better on coloured cards, and more.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 **1.4.3**
 - AI pictures now use your own OpenRouter key (⚙ › **AI pictures key…**), with no daily limit.
