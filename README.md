@@ -45,19 +45,27 @@ These links always give the newest version. Every feature is free to try for **1
 | 📏 **Any unit** | Show and type sizes in mm, cm, inches, feet, points or pixels. |
 | 🌐 **12 languages** | English, मराठी, हिन्दी, ગુજરાતી, বাংলা, ਪੰਜਾਬੀ, ଓଡ଼ିଆ, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം and اردو — for the screens and for card text. Kruti Dev files show exactly as typed. |
 | 🪪 **Craftu helper** | A friendly helper on every screen. Ask how to do anything, or let it do jobs step by step — you approve every step and can undo any change. |
+| 💾 **Backup & history** | See your work history, back up everything or just one template, automatic daily backup, restore only what you need. |
 | 🔒 **Private** | All your data stays on your own computer. |
 
 ---
 
-## 🆕 What's new in 1.4.6
+## 🆕 What's new in 1.4.7
 
+- **💾 Backup & history** — see everything done in the app, day by day (records added or changed, photos, printed cards, design changes). Back up just one template, one day's work, or everything, with one click.
+- **Automatic daily backup** — the app saves a backup of all your data every day by itself (the last 10 are kept).
+- **Restore only what you need** — pick which templates to bring back from a backup; everything else stays. Your current data is saved first, just in case.
+- **📖 User guide inside the app** — quick start, every feature explained with "Show me" buttons, and fixes for common problems, in all 12 languages.
+- **✨ AI edit for one photo or all** — fix a single photo from its row, or all photos at once.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.4.6**
 - **Shree-Lipi in more languages** — Excel and Word files typed in Shree-Lipi **Tamil** (Shree-Tam-0802), **Kannada** (Shree-Kan-0850), **Telugu** (Shree-Tel-0900 / 0902 / 0908W) and **Odia** are now turned into proper Unicode on import.
 - **More Hindi / Marathi Shree-Lipi fonts** — Shree-Dev-0715, the 0708 family and ITRFK-Dev7 convert correctly too.
 - **Unicode Shree-Lipi fonts** (Shree Devanagari, DEVX, NXT) are left exactly as they are.
 - **Smarter check** — the import points out any name where the old font could not be fully converted.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 **1.4.5**
 - **Photo edits for everyone at once** — set up one photo the way you like (shape, background, colour, face size, skin smoothing) and press **Use for all other photos**. **✨ AI photos** now shows a before/after preview, and has **Stop** and **Undo**.
