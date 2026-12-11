@@ -14,7 +14,7 @@ For schools, colleges, offices, hospitals and events. Works offline on Windows a
 ![macOS](https://img.shields.io/badge/macOS-Apple%20silicon%20%7C%20Intel-111111)
 ![Free trial](https://img.shields.io/badge/free%20trial-15%20days-16a34a)
 
-[Website](https://idcraft-studio-9q9.pages.dev) · [Download](#-download) · [Features](#-features) · [What's new](#-whats-new-in-145) · [Install help](#-install) · [Licence](#-licence-and-prices) · [FAQ](#-questions)
+[Website](https://idcraft-studio-9q9.pages.dev) · [Download](#-download) · [Features](#-features) · [What's new](#-whats-new-in-146) · [Install help](#-install) · [Licence](#-licence-and-prices) · [FAQ](#-questions)
 
 </div>
 
@@ -49,15 +49,21 @@ These links always give the newest version. Every feature is free to try for **1
 
 ---
 
-## 🆕 What's new in 1.4.5
+## 🆕 What's new in 1.4.6
 
+- **Shree-Lipi in more languages** — Excel and Word files typed in Shree-Lipi **Tamil** (Shree-Tam-0802), **Kannada** (Shree-Kan-0850), **Telugu** (Shree-Tel-0900 / 0902 / 0908W) and **Odia** are now turned into proper Unicode on import.
+- **More Hindi / Marathi Shree-Lipi fonts** — Shree-Dev-0715, the 0708 family and ITRFK-Dev7 convert correctly too.
+- **Unicode Shree-Lipi fonts** (Shree Devanagari, DEVX, NXT) are left exactly as they are.
+- **Smarter check** — the import points out any name where the old font could not be fully converted.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+**1.4.5**
 - **Photo edits for everyone at once** — set up one photo the way you like (shape, background, colour, face size, skin smoothing) and press **Use for all other photos**. **✨ AI photos** now shows a before/after preview, and has **Stop** and **Undo**.
 - **Many more old Indian fonts** — names typed in Kruti Dev, Devlys, Shree-Lipi (0714, 0702, 0715, Dev Ratna, San-0962), Akruti, Chanakya, Walkman Chanakya, Shivaji, APS-DV, DV-TTSurekh, 4CGandhi, Shusha and AnmolLipi are turned into proper Unicode when you import an Excel or Word file.
 - **Dates and numbers stay as typed** — phone numbers, dates and e-mail addresses in those fonts are never changed.
 - **A check when it matters** — if a font's conversion is new, the import asks you to look over the names and shows any that still have unknown signs.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 **1.4.4**
 - **Craftu, your helper** — press **Ctrl + Space** or **F1**, or type *"hey craftu"*. Ask in any of the 12 languages or in Hinglish. Craftu can import an Excel file, change the card size, add a QR code, set the background and more — asking for your OK at every step, with **Undo** for every change.
